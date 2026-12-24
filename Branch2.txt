@@ -1,0 +1,3 @@
+this is the branch 2 branch's file
+
+this is the repositary , where i am doing hands on while learning git, github
