@@ -1,6 +1,6 @@
 Get the user data
 accept the data and process it
-
+here I am editing to learn merge conflict when pulling from server to clients
 working on learning rebase and this main is branched with branch1
 
 changesss made in branch1 branch
